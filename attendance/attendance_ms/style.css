@@ -1,0 +1,178 @@
+/* =========================================
+   ATTENDANCE MONITORING SYSTEM THEME
+   Violet / Professional School UI
+========================================= */
+
+:root {
+  /* ===== PRIMARY BRAND COLORS ===== */
+  --color-primary-main: #6b3d80;
+  --color-primary-dark: #4c2b5b;
+  --color-primary-light: #a855f7;
+  --color-primary-lighter: #c084fc;
+  --color-primary-lightest: #e9d5ff;
+
+  /* ===== BACKGROUND ===== */
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+
+  /* ===== TEXT ===== */
+  --text-main: #475569;
+  --text-dark: #334155;
+  --text-light: #ffffff;
+
+  /* ===== BORDERS ===== */
+  --border-light: #e2e8f0;
+}
+
+/* =========================================
+   GLOBAL
+========================================= */
+
+body {
+  background-color: var(--bg-app);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+  width: 250px;
+  background: linear-gradient(
+    180deg,
+    var(--color-primary-main),
+    var(--color-primary-dark)
+  );
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar .logo {
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sidebar .nav-link {
+  color: #f3e8ff;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+
+.sidebar .logout {
+  margin-top: auto;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* TOP BAR */
+.top-bar {
+  background-color: var(--bg-card);
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+/* =========================================
+   WELCOME BOX
+========================================= */
+
+.welcome-box {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-light),
+    var(--color-primary-main)
+  );
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 18px rgba(107, 61, 128, 0.25);
+}
+
+/* =========================================
+   STAT CARDS
+========================================= */
+
+.stat-card {
+  background-color: var(--bg-card);
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary-light);
+}
+
+.stat-card small {
+  color: var(--text-main);
+}
+
+.stat-card h3 {
+  margin-top: 10px;
+  color: var(--color-primary-main);
+  font-weight: bold;
+}
+
+/* =========================================
+   QUICK ACTIONS
+========================================= */
+
+.quick-actions {
+  margin-top: 30px;
+}
+
+.quick-actions p {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* CUSTOM PURPLE BUTTON */
+.btn-purple {
+  background-color: var(--color-primary-main);
+  color: white;
+  border-radius: 10px;
+  padding: 8px 18px;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-purple:hover {
+  background-color: var(--color-primary-dark);
+}
